@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Joshua Byrnes | Educational Technologist from Sydney, Australia</title>
+  <title>Joshua Byrnes | Educational Designer from Sydney, Australia</title>
   <meta name="description" content="Portfolio of Joshua Byrnes, a passionate designer/developer based in Australia." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
@@ -178,36 +178,14 @@
       position: relative;
       overflow: hidden;
     }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
+    .hero-inner {
       max-width: var(--max);
       margin: 0 auto;
       width: 100%;
     }
-    .hero-eyebrow {
-      font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1.5rem;
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-    .hero-eyebrow::before {
-      content: '';
-      display: block;
-      width: 32px;
-      height: 1px;
-      background: var(--accent);
-    }
     h1 {
       font-family: var(--serif);
-      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-size: clamp(3rem, 8.5vw, 7.5rem);
       font-weight: 400;
       line-height: 1.05;
       letter-spacing: -0.02em;
@@ -219,8 +197,8 @@
     }
     .hero-desc {
       color: var(--muted);
-      font-size: 1.1rem;
-      max-width: 440px;
+      font-size: 1.2rem;
+      max-width: 620px;
       margin-bottom: 2.5rem;
       line-height: 1.8;
     }
@@ -268,57 +246,13 @@
       letter-spacing: 0.06em;
     }
 
-    /* Hero image / card */
-    .hero-visual {
+    /* Hero status pills */
+    .hero-pills {
       display: flex;
-      justify-content: flex-end;
-      position: relative;
-    }
-    .avatar-card {
-      background: var(--bg2);
-      border: 1px solid var(--border);
-      border-radius: 2rem;
-      padding: 2rem;
-      width: 320px;
-      position: relative;
-      overflow: hidden;
-    }
-    .avatar-card:hover { border-color: rgba(var(--accent-rgb),0.3); }
-    .avatar-card::before {
-      content: '';
-      position: absolute;
-      top: -80px; right: -80px;
-      width: 200px; height: 200px;
-      background: radial-gradient(circle, rgba(var(--accent-rgb),0.12) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .avatar-img {
-      width: 100%;
-      aspect-ratio: 1;
-      border-radius: 1.5rem;
-      background: var(--bg3);
+      gap: 0.5rem;
+      flex-wrap: wrap;
       margin-bottom: 1.5rem;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--serif);
-      font-size: 4rem;
-      color: var(--accent);
-      border: 1px solid var(--border);
-      /* Replace the line below with: background-image: url('your-photo.jpg'); background-size: cover; */
     }
-    .avatar-name {
-      font-family: var(--serif);
-      font-size: 1.4rem;
-      margin-bottom: 4px;
-    }
-    .avatar-role {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-bottom: 1.25rem;
-    }
-    .avatar-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; }
     .chip {
       font-size: 0.75rem;
       font-weight: 500;
@@ -688,9 +622,7 @@
 
     /* ── Responsive ── */
     @media (max-width: 900px) {
-      .hero-grid, .about-grid, .contact-inner { grid-template-columns: 1fr; }
-      .hero-visual { justify-content: flex-start; margin-top: 2rem; }
-      .avatar-card { width: 100%; max-width: 360px; }
+      .about-grid, .contact-inner { grid-template-columns: 1fr; }
       .timeline-item { grid-template-columns: 1fr; }
       .timeline-item::after { display: none; }
       .timeline-dot { display: none; }
@@ -744,42 +676,29 @@
 
   <!-- ── HERO ── -->
   <section id="hero">
-    <div class="hero-grid">
-      <div>
-        <p class="hero-eyebrow fade-up delay-1">Available for opportunities</p>
-        <h1 class="fade-up delay-2">
-          Hi, I'm<br><em>Joshua Byrnes</em>
-        </h1>
-        <p class="hero-desc fade-up delay-3">
-          I'm a creative learning design specialist from Sydney, Australia — I build innovative learning experiences that keep learners engaged.
-        </p>
-        <div class="hero-btns fade-up delay-4">
-          <a href="#projects" class="btn btn-primary">My work</a>
-          <a href="byrnes-joshua_capability-statement.pdf" class="btn btn-outline" download>Statement<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
-            <polyline points="7 10 12 15 17 10"/>
-            <line x1="12" y1="15" x2="12" y2="3"/>
-          </svg></a>
-          <a href="byrnes-joshua_résumé.pdf" class="btn btn-outline" download>Résumé<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
-            <polyline points="7 10 12 15 17 10"/>
-            <line x1="12" y1="15" x2="12" y2="3"/>
-          </svg></a>
-        </div>
+    <div class="hero-inner">
+      <div class="hero-pills fade-up delay-1">
+        <span class="chip active">● Available</span>
+        <span class="chip">Hybrid/Remote</span>
       </div>
-
-      <div class="hero-visual fade-up delay-3">
-        <div class="avatar-card">
-          <div class="avatar-img">
-            <img src="profile.png" alt="Joshua Byrnes" style="width:100%;height:100%;object-fit:cover;">
-          </div>
-          <div class="avatar-name">Joshua Byrnes</div>
-          <div class="avatar-role">Educational Technologist<br>Sydney, Australia</div>
-          <div class="avatar-chips">
-            <span class="chip active">● Available</span>
-            <span class="chip">Hybrid/Remote</span>
-          </div>
-        </div>
+      <h1 class="fade-up delay-2">
+        Hi, I'm<br><em>Joshua Byrnes</em>
+      </h1>
+      <p class="hero-desc fade-up delay-3">
+        I'm a creative learning design specialist based in the Blue Mountains. <br/>I build innovative learning experiences at Western Sydney University, and I'm looking for new opportunities.
+      </p>
+      <div class="hero-btns fade-up delay-4">
+        <a href="#projects" class="btn btn-primary">My work</a>
+        <a href="byrnes-joshua_capability-statement.pdf" class="btn btn-outline" download>Statement<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg></a>
+        <a href="byrnes-joshua_résumé.pdf" class="btn btn-outline" download>Résumé<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg></a>
       </div>
     </div>
   </section>
@@ -790,16 +709,16 @@
       <div class="about-grid">
         <div class="reveal">
           <span class="tag">About me</span>
-          <h2 class="section-title">Evidence-driven, <em>pedagogy-first</em> technology solutions.</h2>
+          <h2 class="section-title">Creative learning experiences driven by <em>pedagogy</em>.</h2>
           <div class="about-body">
             <p>
-              I'm a <strong>creative learning specialist</strong> based in the lower Blue Mountains and I'm looking for career opportunities.
+              I'm a creative technologist interested in all things design, with a history of formal education spanning multimedia, graphic design, and architecture. I'm also keenly interested in continuous self-improvement, and dedicate myself to upskilling in a range of creative disciplines and emerging technologies. I believe a well-developed sense of design grounded in an understanding of technical realities and constraints is essential to sound strategic leadership.
             </p>
             <p>
-              My education and career have spanned a range of creative and technical disciplines, but my current role at Western Sydney University has led me to my primary interest: <strong>helping build the future of education</strong>. I've led a number of complex, collaborative, and multidisciplinary projects from inception to completion, and I'm ready to take the next step.
+              My career started in fast-paced commercial environments oriented toward marketing goals. However, my current role at Western Sydney University has led me to my passion: working across disciplines to build scalable, engaging, and accessible digital learning experiences. I've had the privilege of leading many complex and fulfilling projects from inception to completion at WSU, but I'm ready to take the next step in my career.
             </p>
             <p>
-              If you're keen to work together, reach out.
+              If you would like to discuss my suitability for a role in your institution, <a href="#contact" style="color: var(--accent);">reach out</a>.
             </p>
           </div>
         </div>
@@ -807,7 +726,7 @@
         <div class="about-aside reveal">
           <div class="detail-row">
             <span class="detail-key">Location</span>
-            <span class="detail-val">Sydney, NSW, Australia</span>
+            <span class="detail-val">Blue Mountains, NSW</span>
           </div>
           <div class="detail-row">
             <span class="detail-key">Experience</span>
@@ -823,10 +742,10 @@
           </div>
           <div class="detail-row">
             <span class="detail-key">Education</span>
-            <span class="detail-val">BappSc. Architectural Science, Curtin University</span>
             <span class="detail-val">Remote Pilot Licence (RePL), CASA</span>
-            <span class="detail-val">Adv. Dip. Communication (Graphic Design), NADC</span>
-            <span class="detail-val">Cert. IV Multimedia, NADC</span>
+            <span class="detail-val">BappSc. Architectural Science, Curtin University</span>
+            <span class="detail-val">Adv. Dip. Communication (Graphic Design), TAFE</span>
+            <span class="detail-val">Cert. IV Multimedia, TAFE</span>
           </div>
         </div>
       </div>
@@ -839,7 +758,7 @@
       <div class="reveal" style="text-align: center; max-width: 540px; margin: 0 auto 3.5rem;">
         <span class="tag">The lessons I've learned</span>
         <h2 class="section-title">Skills &amp; Expertise</h2>
-        <p class="section-sub" style="margin: 0 auto;">With formal education in multimedia, graphic design, and architecture, I'm a digital Swiss Army knife with a broad toolkit covering the aesthetic to the technical.</p>
+        <p class="section-sub" style="margin: 0 auto;">My digital toolkit is broad, with formal education in multimedia, graphic design and architecture, and a passion for self-learning in much more.</p>
       </div>
 
       <div class="skills-grid">
@@ -921,7 +840,6 @@
           <span class="tag">The work I've done</span>
           <h2 class="section-title">Projects</h2>
         </div>
-        <a href="https://www.youtube.com/@joshua.byrnes" target="_blank" rel="noopener" class="btn btn-outline">View more on YouTube</a>
       </div>
 
       <div class="projects-grid">
@@ -941,7 +859,7 @@
             <div class="project-links">
               <a href="https://westernx.edu.au/courses/video-production-fundamentals/?cl=1&redirectTo=https%3A%2F%2Fwesternx.edu.au%2Fcourses%2Fvideo-production-fundamentals%2Fhomepage%2F%3Fcl%3D1" class="project-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                Live demo
+                Live
               </a>
               <a href="https://youtube.com/playlist?list=PL6BTSdjlzerZTLhmFUzT6cvDsYa3qwvBK&si=UvYIDyuzD86X1KsH" class="project-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -950,7 +868,7 @@
                   <line x1="19" y1="12" x2="24" y2="12"/>
                   <line x1="19" y1="16" x2="24" y2="16"/>
                 </svg>
-                Video playlist
+                Playlist
               </a>
             </div>
           </div>
@@ -975,7 +893,7 @@
                   <line x1="19" y1="12" x2="24" y2="12"/>
                   <line x1="19" y1="16" x2="24" y2="16"/>
                 </svg>
-                Video playlist
+                Playlist
               </a>
             </div>
           </div>
@@ -995,7 +913,7 @@
             <div class="project-links">
               <a href="https://cenariovr.com/app/#/view/od2?zfile=live.zip&id=31574" class="project-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                Live demo
+                Live
               </a>
             </div>
           </div>
@@ -1016,7 +934,7 @@
             <div class="project-links">
               <a href="https://westernx.edu.au/courses/360-fundamentals/homepage/?cl=1" class="project-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                Live demo
+                Live
               </a>
               <a href="https://youtube.com/playlist?list=PL6BTSdjlzerbro8RcvH8K3-u_dCKSJmfA&si=azrW95SCH7rvN8kl" class="project-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1025,7 +943,7 @@
                   <line x1="19" y1="12" x2="24" y2="12"/>
                   <line x1="19" y1="16" x2="24" y2="16"/>
                 </svg>
-                Video playlist
+                Playlist
               </a>
             </div>
           </div>
@@ -1043,9 +961,12 @@
           </div>
           <div class="project-foot">
             <div class="project-links">
-              <a href="#" class="project-link">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                Live demo
+              <a href="https://youtu.be/uF0ltCD0r3Q?si=XYpNVEIQDZL6BOhW" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <polygon points="9.5 8 16 12 9.5 16" fill="currentColor" stroke="none"/>
+                  </svg>
+                Video
               </a>
             </div>
           </div>
@@ -1064,12 +985,10 @@
           <div class="project-foot">
             <div class="project-links">
               <a href="https://youtu.be/MC5UIXq8v3s?si=VclutJBdhbkeGXy9" class="project-link">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="5 3 19 12 5 21 5 3" fill="currentColor" stroke="none"/>
-                  <line x1="19" y1="8" x2="24" y2="8"/>
-                  <line x1="19" y1="12" x2="24" y2="12"/>
-                  <line x1="19" y1="16" x2="24" y2="16"/>
-                </svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <polygon points="9.5 8 16 12 9.5 16" fill="currentColor" stroke="none"/>
+                  </svg>
                 Video
               </a>
             </div>
@@ -1088,9 +1007,12 @@
           </div>
           <div class="project-foot">
             <div class="project-links">
-              <a href="https://l2l.westernsydney.edu.au/" class="project-link">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                Live demo
+              <a href="https://youtu.be/Sdcia5T6Mz8?si=VG2O5Cd-YthFziKq" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <polygon points="9.5 8 16 12 9.5 16" fill="currentColor" stroke="none"/>
+                  </svg>
+                Video
               </a>
             </div>
           </div>
@@ -1119,7 +1041,7 @@
                   <line x1="19" y1="12" x2="24" y2="12"/>
                   <line x1="19" y1="16" x2="24" y2="16"/>
                 </svg>
-                Video playlist
+                Playlist
               </a>
             </div>
           </div>
@@ -1140,7 +1062,7 @@
             <div class="project-links">
               <a href="https://teaching.westernsydney.edu.au/unity/virtual-lab/" class="project-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                Live demo
+                Live
               </a>
             </div>
           </div>
@@ -1169,7 +1091,7 @@
           <div class="timeline-body">
             <div class="timeline-role">Senior Creative Content Developer</div>
             <div class="timeline-desc">
-              Built innovative experiences embedded into online learning environments, enhancing subjects, engaging students, and improving outcomes.
+              Collaborated with technical specialists, academics and industry partners to design and build innovative digital learning content, and embed it into online learning environments. Managed a large inventory of specialist multimedia equipment, coordinated shoot logistics, and contributed to institution-wide strategy.
             </div>
             <div class="timeline-tags">
               <span class="tl-tag">Design</span>
@@ -1250,7 +1172,7 @@
           <span class="tag">Get in touch</span>
           <h2 class="section-title">Let's work <em>together</em></h2>
           <p class="section-sub">
-            Whether you have a project in mind or just want to find out more about me, drop a line.
+            Whether you're recruiting for a position at your institution or would just like to work together on a project, reach out.
           </p>
           <div class="contact-links">
             <a href="#contact" class="contact-link" data-obf-email>
@@ -1270,7 +1192,7 @@
               </div>
               <div>
                 <span class="contact-link-label">Seek</span>
-                <span class="contact-link-value">Joshua Byrnes | Educational Technologist</span>
+                <span class="contact-link-value">Joshua Byrnes | Profile</span>
               </div>
             </a>
           </div>
@@ -1382,7 +1304,7 @@
 
     // ── Card tilt ──
     (function () {
-      document.querySelectorAll('.skill-card, .project-card, .avatar-card').forEach(card => {
+      document.querySelectorAll('.skill-card, .project-card').forEach(card => {
         const shine = document.createElement('div');
         shine.style.cssText = 'position:absolute;inset:0;border-radius:inherit;pointer-events:none;transition:background 0.1s;';
         card.appendChild(shine);
